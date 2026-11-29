@@ -1,5 +1,5 @@
 {
- "count": 180,
+ "count": 179,
  "collections": [
   {
    "key": "Z94EMMSX",
@@ -454,47 +454,6 @@
    "language": "en",
    "collections": [
     "B4U4EXS2"
-   ],
-   "tags": []
-  },
-  {
-   "key": "JA9V7TUN",
-   "itemType": "bookSection",
-   "title": "Prosody versus Syntax, or Prosody and Syntax? Evaluating Accounts of Delta-Band Tracking",
-   "creators": [
-    {
-     "creatorType": "editor",
-     "firstName": "Lars",
-     "lastName": "Meyer"
-    },
-    {
-     "creatorType": "editor",
-     "firstName": "Antje",
-     "lastName": "Strauss"
-    },
-    {
-     "creatorType": "author",
-     "firstName": "Cas W.",
-     "lastName": "Coopmans"
-    },
-    {
-     "creatorType": "author",
-     "firstName": "Andrea E.",
-     "lastName": "Martin"
-    }
-   ],
-   "bookTitle": "Rhythms of Speech and Language",
-   "edition": "1",
-   "date": "2026-3-31",
-   "publisher": "Cambridge University Press",
-   "pages": "296-315",
-   "ISBN": "978-1-009-29588-8 978-1-009-29584-0 978-1-009-29585-7",
-   "DOI": "10.1017/9781009295888.021",
-   "url": "https://www.cambridge.org/core/product/identifier/9781009295888%23bp20/type/book_part",
-   "shortTitle": "Prosody versus Syntax, or Prosody and Syntax?",
-   "language": "en",
-   "collections": [
-    "BZPLIYJA"
    ],
    "tags": []
   },
