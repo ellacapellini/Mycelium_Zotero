@@ -1,5 +1,5 @@
 {
- "count": 179,
+ "count": 182,
  "collections": [
   {
    "key": "Z94EMMSX",
@@ -5975,6 +5975,57 @@
    ]
   },
   {
+   "key": "EUSRGMND",
+   "itemType": "book",
+   "title": "Reading Greek. Text and vocabulary",
+   "creators": [
+    {
+     "creatorType": "editor",
+     "name": "Joint Association of Classical Teachers"
+    }
+   ],
+   "edition": "2nd ed",
+   "date": "2007",
+   "publisher": "Cambridge University Press",
+   "place": "Cambridge, UK ; New York",
+   "numPages": "289",
+   "ISBN": "978-0-521-69851-1",
+   "language": "en",
+   "tags": [
+    "Grammar",
+    "Greek language",
+    "Readers"
+   ],
+   "collections": [
+    "XF9BMQ52"
+   ]
+  },
+  {
+   "key": "2QP4XXIG",
+   "itemType": "book",
+   "title": "Reading Greek. Grammar and exercises",
+   "creators": [
+    {
+     "creatorType": "editor",
+     "name": "Joint Association of Classical Teachers"
+    }
+   ],
+   "edition": "2nd ed",
+   "date": "2007",
+   "publisher": "Cambridge University Press",
+   "place": "Cambridge ; New York",
+   "numPages": "543",
+   "ISBN": "978-0-521-69852-8",
+   "language": "en",
+   "tags": [
+    "Grammar",
+    "Greek language"
+   ],
+   "collections": [
+    "XF9BMQ52"
+   ]
+  },
+  {
    "key": "PJWEX5K9",
    "itemType": "book",
    "title": "Dynamical systems in neuroscience: the geometry of excitability and bursting",
@@ -6872,6 +6923,47 @@
    "language": "en",
    "collections": [
     "D5UAEACJ"
+   ],
+   "tags": []
+  },
+  {
+   "key": "28XY2T7A",
+   "itemType": "journalArticle",
+   "title": "Languages evolve ergodically: Clarifications and responses",
+   "creators": [
+    {
+     "creatorType": "author",
+     "firstName": "Balthasar",
+     "lastName": "Bickel"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Anne-Lise",
+     "lastName": "Giraud"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Klaus",
+     "lastName": "Zuberbühler"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Carel",
+     "lastName": "Van Schaik"
+    }
+   ],
+   "publicationTitle": "Physics of Life Reviews",
+   "date": "07/2026",
+   "volume": "57",
+   "pages": "160-163",
+   "journalAbbreviation": "Physics of Life Reviews",
+   "DOI": "10.1016/j.plrev.2026.03.006",
+   "url": "https://linkinghub.elsevier.com/retrieve/pii/S1571064526000278",
+   "ISSN": "15710645",
+   "shortTitle": "Languages evolve ergodically",
+   "language": "en",
+   "collections": [
+    "J4Q3Q3PY"
    ],
    "tags": []
   },
