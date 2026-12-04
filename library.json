@@ -1,10 +1,15 @@
 {
- "count": 184,
+ "count": 190,
  "collections": [
   {
    "key": "Z94EMMSX",
    "name": "AI Safety",
    "parent": null
+  },
+  {
+   "key": "XUFL8H7G",
+   "name": "Amortised & Simulation-Based Inference",
+   "parent": "8UP5AGWV"
   },
   {
    "key": "CWAJKGVH",
@@ -50,6 +55,11 @@
    "key": "VBNRVB7V",
    "name": "Bayesian Brian & Cognitive Foundations",
    "parent": "MN4PLWQI"
+  },
+  {
+   "key": "8UP5AGWV",
+   "name": "Bayesian Inference & Model Evaluation",
+   "parent": null
   },
   {
    "key": "HCPQZIM4",
@@ -107,6 +117,11 @@
    "parent": "ZXZ2C8AN"
   },
   {
+   "key": "HLAT42TX",
+   "name": "Evaluation under Dependence",
+   "parent": "S7LZN7F7"
+  },
+  {
    "key": "E88TA6N6",
    "name": "Evolution & Architecture of Neural Control",
    "parent": "6PZGWQJG"
@@ -124,7 +139,7 @@
   {
    "key": "9LJ8YV5H",
    "name": "Gaussian Processes & Hierarchical Bayes",
-   "parent": "MN4PLWQI"
+   "parent": "8UP5AGWV"
   },
   {
    "key": "R2CABLCD",
@@ -134,7 +149,7 @@
   {
    "key": "W78TD57W",
    "name": "Hierarchical & Mixed Effects Methodology",
-   "parent": "MN4PLWQI"
+   "parent": "8UP5AGWV"
   },
   {
    "key": "CG8AGXXE",
@@ -184,12 +199,17 @@
   {
    "key": "J8VYHPAS",
    "name": "MCMC & Convergence Diagnostics",
-   "parent": "MN4PLWQI"
+   "parent": "8UP5AGWV"
   },
   {
    "key": "8SJUQQ57",
    "name": "ML & Compositional Models",
    "parent": "388RS579"
+  },
+  {
+   "key": "S7LZN7F7",
+   "name": "Model Comparison & Cross-Validation",
+   "parent": "8UP5AGWV"
   },
   {
    "key": "4FKE4F8W",
@@ -290,6 +310,11 @@
    "key": "D5UAEACJ",
    "name": "Surprisal & Language Models",
    "parent": "MN4PLWQI"
+  },
+  {
+   "key": "AW9VHZYN",
+   "name": "Workflow & Prior Specification",
+   "parent": "8UP5AGWV"
   }
  ],
  "items": [
@@ -963,6 +988,53 @@
    ]
   },
   {
+   "key": "AB8GJKAK",
+   "itemType": "preprint",
+   "title": "From Mice to Trains: Amortized Bayesian Inference on Graph Data",
+   "creators": [
+    {
+     "creatorType": "author",
+     "firstName": "Svenja",
+     "lastName": "Jedhoff"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Elizaveta",
+     "lastName": "Semenova"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Aura",
+     "lastName": "Raulo"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Anne",
+     "lastName": "Meyer"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Paul-Christian",
+     "lastName": "Bürkner"
+    }
+   ],
+   "abstractNote": "Graphs arise across diverse domains, from biology and chemistry to social and information networks, as well as in transportation and logistics. Inference on graph-structured data requires methods that are permutation-invariant, scalable across varying sizes and sparsities, and capable of capturing complex long-range dependencies, making posterior estimation on graph parameters particularly challenging. Amortized Bayesian Inference (ABI) is a simulation-based framework that employs generative neural networks to enable fast, likelihood-free posterior inference. We adapt ABI to graph data to address these challenges to perform inference on node-, edge-, and graph-level parameters. Our approach couples permutation-invariant graph encoders with flexible neural posterior estimators in a twomodule pipeline: a summary network maps attributed graphs to fixed-length representations, and an inference network approximates the posterior over parameters. In this setting, several neural architectures can serve as the summary network. In this work we evaluate multiple architectures and assess their performance on controlled synthetic settings and two real-world domains — biology and logistics — in terms of recovery and calibration.",
+   "repository": "arXiv",
+   "archiveID": "arXiv:2601.02241",
+   "date": "2026-05-04",
+   "DOI": "10.48550/arXiv.2601.02241",
+   "url": "http://arxiv.org/abs/2601.02241",
+   "shortTitle": "From Mice to Trains",
+   "language": "en",
+   "tags": [
+    "Computer Science - Machine Learning",
+    "Statistics - Machine Learning"
+   ],
+   "collections": [
+    "XUFL8H7G"
+   ]
+  },
+  {
    "key": "4K2DSEI8",
    "itemType": "preprint",
    "title": "On the Normalization of Confusion Matrices: Methods and Geometric Interpretations",
@@ -1226,6 +1298,53 @@
    ],
    "collections": [
     "PWWPG7N8"
+   ]
+  },
+  {
+   "key": "QUEVL5SL",
+   "itemType": "preprint",
+   "title": "To select or not to select: predictively consistent priors instead of model selection",
+   "creators": [
+    {
+     "creatorType": "author",
+     "firstName": "Anna Elisabeth",
+     "lastName": "Riha"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Leevi",
+     "lastName": "Lindgren"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "David",
+     "lastName": "Kohns"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Paul-Christian",
+     "lastName": "Bürkner"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Aki",
+     "lastName": "Vehtari"
+    }
+   ],
+   "abstractNote": "Bayesian modelling workflows often consider multiple candidate models of varying complexity. Model selection is commonly used to navigate potential trade-offs between model complexity and generalisability to new data. We study when model selection is unnecessary or can even be harmful for predictive performance in finite data regimes and find that the need for selecting simpler models can depend on prior choice. We formalise predictively consistent priors, which keep prior predictive implications stable as model complexity increases. Across examples and numerical experiments, including adding covariates in linear and logistic regression, forward variable selection, and nonlinear modelling, flexible models with predictively consistent priors typically match or outperform selected simpler models in out-of-sample predictive performance. When selection helps, it can indicate poor joint prior implications, such as excessive prior mass on implausible predictive values. Based on our findings, we propose replacing the notion of sparsity or parsimony at the level of model components with specifying priors that remain sensible in predictive space as models become more complex.",
+   "repository": "arXiv",
+   "date": "2026",
+   "DOI": "10.48550/ARXIV.2606.22850",
+   "url": "https://arxiv.org/abs/2606.22850",
+   "shortTitle": "To select or not to select",
+   "language": "en",
+   "tags": [
+    "FOS: Computer and information sciences",
+    "Methodology (stat.ME)"
+   ],
+   "collections": [
+    "AW9VHZYN",
+    "S7LZN7F7"
    ]
   },
   {
@@ -3774,6 +3893,45 @@
    "tags": []
   },
   {
+   "key": "UJE3GF56",
+   "itemType": "journalArticle",
+   "title": "Approximate leave-future-out cross-validation for Bayesian time series models",
+   "creators": [
+    {
+     "creatorType": "author",
+     "firstName": "Paul-Christian",
+     "lastName": "Bürkner"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Jonah",
+     "lastName": "Gabry"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Aki",
+     "lastName": "Vehtari"
+    }
+   ],
+   "abstractNote": "One of the common goals of time series analysis is to use the observed series to inform predictions for future observations. In the absence of any actual new data to predict, cross-validation can be used to estimate a model’s future predictive accuracy, for instance, for the purpose of model comparison or selection. Exact cross-validation for Bayesian models is often computationally expensive, but approximate cross-validation methods have been developed, most notably methods for leave-one-out cross-validation (LOO-CV). If the actual prediction task is to predict the future given the past, LOO-CV provides an overly optimistic estimate because the information from future observations is available to inﬂuence predictions of the past. To properly account for the time series structure, we can use leave-future-out cross-validation (LFO-CV). Like exact LOO-CV, exact LFO-CV requires reﬁtting the model many times to diﬀerent subsets of the data. Using Pareto smoothed importance sampling, we propose a method for approximating exact LFO-CV that drastically reduces the computational costs while also providing informative diagnostics about the quality of the approximation.",
+   "publicationTitle": "Journal of Statistical Computation and Simulation",
+   "date": "2020-09-21",
+   "volume": "90",
+   "issue": "14",
+   "pages": "2499-2523",
+   "journalAbbreviation": "Journal of Statistical Computation and Simulation",
+   "DOI": "10.1080/00949655.2020.1783262",
+   "url": "http://arxiv.org/abs/1902.06281",
+   "ISSN": "0094-9655, 1563-5163",
+   "language": "en",
+   "tags": [
+    "Statistics - Methodology"
+   ],
+   "collections": [
+    "HLAT42TX"
+   ]
+  },
+  {
    "key": "5YUMQY6S",
    "itemType": "journalArticle",
    "title": "Theorizing about the Syntax of Human Language: a",
@@ -3939,6 +4097,41 @@
     "topic: normative-modelling"
    ],
    "collections": []
+  },
+  {
+   "key": "EQUK3SUR",
+   "itemType": "preprint",
+   "title": "Toward a principled Bayesian workflow in cognitive science",
+   "creators": [
+    {
+     "creatorType": "author",
+     "firstName": "Daniel J.",
+     "lastName": "Schad"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Michael",
+     "lastName": "Betancourt"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Shravan",
+     "lastName": "Vasishth"
+    }
+   ],
+   "abstractNote": "Experiments in research on memory, language, and in other areas of cognitive science are increasingly being analyzed using Bayesian methods. This has been facilitated by the development of probabilistic programming languages such as Stan, and easily accessible front-end packages such as brms. The utility of Bayesian methods, however, ultimately depends on the relevance of the Bayesian model, in particular whether or not it accurately captures the structure of the data and the data analyst’s domain expertise. Even with powerful software, the analyst is responsible for verifying the utility of their model. To demonstrate this point, we introduce a principled Bayesian workﬂow (Betancourt, 2018) to cognitive science. Using a concrete working example, we describe basic questions one should ask about the model: prior predictive checks, computational faithfulness, model sensitivity, and posterior predictive checks. The running example for demonstrating the workﬂow is data on reading times with a linguistic manipulation of object versus subject relative clause sentences. This principled Bayesian workﬂow also demonstrates how to use domain knowledge to inform prior distributions. It provides guidelines and checks for valid data analysis, avoiding overﬁtting complex models to noise, and capturing relevant data structure in a probabilistic model. Given the increasing use of Bayesian methods, we aim to discuss how these methods can be properly employed to obtain robust answers to scientiﬁc questions. All data and code accompanying this paper are available from https://osf.io/b2vx9/.",
+   "repository": "arXiv",
+   "archiveID": "arXiv:1904.12765",
+   "date": "2020-02-28",
+   "DOI": "10.48550/arXiv.1904.12765",
+   "url": "http://arxiv.org/abs/1904.12765",
+   "language": "en",
+   "tags": [
+    "Statistics - Methodology"
+   ],
+   "collections": [
+    "AW9VHZYN"
+   ]
   },
   {
    "key": "MINDBXQD",
@@ -4172,6 +4365,42 @@
     "topic: sequential-structure"
    ],
    "collections": []
+  },
+  {
+   "key": "7QWK74G3",
+   "itemType": "preprint",
+   "title": "The experiment is just as important as the likelihood in understanding the prior: A cautionary note on robust cognitive modelling",
+   "creators": [
+    {
+     "creatorType": "author",
+     "firstName": "Lauren",
+     "lastName": "Kennedy"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Daniel",
+     "lastName": "Simpson"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Andrew",
+     "lastName": "Gelman"
+    }
+   ],
+   "abstractNote": "Cognitive modelling shares many features with statistical modelling, making it seem trivial to borrow from the practices of robust Bayesian statistics to protect the practice of robust cognitive modelling. We take one aspect of statistical workﬂow—prior predictive checks—and explore how they might be applied to a cognitive modelling task. We ﬁnd that it is not only the likelihood that is needed to interpret the priors, we also need to incorporate experiment information as well. This suggests that while cognitive modelling might borrow from statistical practices, especially workﬂow, care must be taken to make the necessary adaptions.",
+   "repository": "arXiv",
+   "archiveID": "arXiv:1905.10341",
+   "date": "2019-07-10",
+   "DOI": "10.48550/arXiv.1905.10341",
+   "url": "http://arxiv.org/abs/1905.10341",
+   "shortTitle": "The experiment is just as important as the likelihood in understanding the prior",
+   "language": "en",
+   "tags": [
+    "Statistics - Applications"
+   ],
+   "collections": [
+    "AW9VHZYN"
+   ]
   },
   {
    "key": "SFSGPRVC",
@@ -6722,6 +6951,49 @@
    "language": "en",
    "collections": [
     "Z3RPBTJU"
+   ],
+   "tags": []
+  },
+  {
+   "key": "D25ZYBC5",
+   "itemType": "journalArticle",
+   "title": "A deep learning method for comparing Bayesian hierarchical models.",
+   "creators": [
+    {
+     "creatorType": "author",
+     "firstName": "Lasse",
+     "lastName": "Elsemüller"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Martin",
+     "lastName": "Schnuerch"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Paul-Christian",
+     "lastName": "Bürkner"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Stefan T.",
+     "lastName": "Radev"
+    }
+   ],
+   "abstractNote": "Bayesian model comparison (BMC) offers a principled approach for assessing the relative merits of competing computational models and propagating uncertainty into model selection decisions. However, BMC is often intractable for the popular class of hierarchical models due to their high-dimensional nested parameter structure. To address this intractability, we propose a deep learning method for performing BMC on any set of hierarchical models which can be instantiated as probabilistic programs. Since our method enables amortized inference, it allows efficient re-estimation of posterior model probabilities and fast performance validation prior to any real-data application. In a series of extensive validation studies, we benchmark the performance of our method against the state-of-theart bridge sampling method and demonstrate excellent amortized inference across all BMC settings. We then showcase our method by comparing four hierarchical evidence accumulation models that have previously been deemed intractable for BMC due to partly implicit likelihoods. Additionally, we demonstrate how transfer learning can be leveraged to enhance training efficiency. We provide reproducible code for all analyses and an open-source implementation of our method.",
+   "publicationTitle": "Psychological Methods",
+   "date": "10/2026",
+   "volume": "31",
+   "issue": "5",
+   "pages": "917-945",
+   "journalAbbreviation": "Psychological Methods",
+   "DOI": "10.1037/met0000645",
+   "url": "https://doi.apa.org/doi/10.1037/met0000645",
+   "ISSN": "1939-1463, 1082-989X",
+   "language": "en",
+   "collections": [
+    "S7LZN7F7",
+    "XUFL8H7G"
    ],
    "tags": []
   },
