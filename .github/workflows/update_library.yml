@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: zotero-update
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -26,4 +30,10 @@ jobs:
           git config user.name "zotero-bot"
           git config user.email "zotero-bot@users.noreply.github.com"
           git add library.json library.bib
-          git diff --cached --quiet || (git commit -m "Daily Zotero update" && git push)
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "Daily Zotero update"
+          git pull --rebase -X theirs origin main
+          git push
