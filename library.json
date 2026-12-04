@@ -1,5 +1,5 @@
 {
- "count": 183,
+ "count": 184,
  "collections": [
   {
    "key": "Z94EMMSX",
@@ -6687,6 +6687,43 @@
    "collections": [
     "B4U4EXS2"
    ]
+  },
+  {
+   "key": "2SAHUY22",
+   "itemType": "journalArticle",
+   "title": "The prosodic word is not universal, but emergent",
+   "creators": [
+    {
+     "creatorType": "author",
+     "firstName": "René",
+     "lastName": "Schiering"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Balthasar",
+     "lastName": "Bickel"
+    },
+    {
+     "creatorType": "author",
+     "firstName": "Kristine A.",
+     "lastName": "Hildebrandt"
+    }
+   ],
+   "abstractNote": "In Prosodic Phonology, domains for the application of phonological patterns are commonly modeled as a Prosodic Hierarchy. The theory predicts, among other things, that (i) prosodic domains cluster on a single universal set of domains (‘Clustering’), and (ii) no level of prosodic structure is skipped in the building of prosodic structure unless this is required by independently motivated higher ranking principles or constraints (‘Strict Succession’). In this paper, we demonstrate that if, as is standardly done, evidence is limited to lexically general phonological processes, some languages systematically violate the Strict Succession Prediction, evidencing no prosodic word domain, and some languages systematically violate the Clustering Prediction, evidencing more than one domain between the phonological phrase and the foot. We substantiate these claims by in-depth studies of phonological rule domains in Vietnamese (Austroasiatic) and Limbu (Sino-Tibetan). As an alternative to the Prosodic Hierarchy framework, we advocate a heuristic for cross-linguistic comparison in which prosodic domains are conceived of as language-particular, intrinsic and highly specific properties of individual phonological rules or constraints. This allows us to explore empirically the actual degree of variation to be encountered across prosodic systems. It turns out that the ‘word’ has no privileged or universal status in phonology, but only emerges through frequent reference of sound patterns to a given construction type in a given language.",
+   "publicationTitle": "Journal of Linguistics",
+   "date": "11/2010",
+   "volume": "46",
+   "issue": "3",
+   "pages": "657-709",
+   "journalAbbreviation": "J. Ling.",
+   "DOI": "10.1017/S0022226710000216",
+   "url": "https://www.cambridge.org/core/product/identifier/S0022226710000216/type/journal_article",
+   "ISSN": "0022-2267, 1469-7742",
+   "language": "en",
+   "collections": [
+    "Z3RPBTJU"
+   ],
+   "tags": []
   },
   {
    "key": "HDFTADXH",
