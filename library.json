@@ -3248,7 +3248,8 @@
     "topic: mcmc"
    ],
    "collections": [
-    "J8VYHPAS"
+    "J8VYHPAS",
+    "S7LZN7F7"
    ]
   },
   {
@@ -3356,7 +3357,9 @@
     "topic: kernel-methods",
     "topic: spatial-priors"
    ],
-   "collections": []
+   "collections": [
+    "9LJ8YV5H"
+   ]
   },
   {
    "key": "B2MV84YA",
@@ -3570,7 +3573,9 @@
     "topic: gaussian-process",
     "topic: kalman-filter"
    ],
-   "collections": []
+   "collections": [
+    "9LJ8YV5H"
+   ]
   },
   {
    "key": "48LW2EW9",
@@ -4046,7 +4051,9 @@
     "topic: hierarchical-bayes",
     "topic: normative-modelling"
    ],
-   "collections": []
+   "collections": [
+    "W78TD57W"
+   ]
   },
   {
    "key": "EQUK3SUR",
@@ -4717,7 +4724,9 @@
     "topic: hierarchical-bayes",
     "topic: model-comparison"
    ],
-   "collections": []
+   "collections": [
+    "S7LZN7F7"
+   ]
   },
   {
    "key": "K6WN24LG",
@@ -4854,7 +4863,9 @@
     "topic: gaussian-process",
     "topic: kalman-filter"
    ],
-   "collections": []
+   "collections": [
+    "9LJ8YV5H"
+   ]
   },
   {
    "key": "AGVU8H9R",
@@ -5966,7 +5977,9 @@
     "topic: hierarchical-bayes",
     "topic: model-recovery"
    ],
-   "collections": []
+   "collections": [
+    "S7LZN7F7"
+   ]
   },
   {
    "key": "BZ4I8SUI",
