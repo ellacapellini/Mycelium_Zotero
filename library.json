@@ -2,11 +2,6 @@
  "count": 190,
  "collections": [
   {
-   "key": "Z94EMMSX",
-   "name": "AI Safety",
-   "parent": null
-  },
-  {
    "key": "XUFL8H7G",
    "name": "Amortised & Simulation-Based Inference",
    "parent": "8UP5AGWV"
@@ -40,11 +35,6 @@
    "key": "H6GUJLT8",
    "name": "Attractor Netwroks & Associative Memory",
    "parent": "6PZGWQJG"
-  },
-  {
-   "key": "ZXZ2C8AN",
-   "name": "Auditory & Sensory Systems",
-   "parent": null
   },
   {
    "key": "BUDY4VK9",
@@ -112,11 +102,6 @@
    "parent": "388RS579"
   },
   {
-   "key": "P77BDW9T",
-   "name": "Efferent Control & MOC System",
-   "parent": "ZXZ2C8AN"
-  },
-  {
    "key": "HLAT42TX",
    "name": "Evaluation under Dependence",
    "parent": "S7LZN7F7"
@@ -130,11 +115,6 @@
    "key": "P6UTVPUD",
    "name": "Evolutionary Genetics",
    "parent": "YK6SHAT8"
-  },
-  {
-   "key": "A3ZHFX6K",
-   "name": "Formal Verification",
-   "parent": null
   },
   {
    "key": "9LJ8YV5H",
@@ -182,16 +162,6 @@
    "parent": "YEIMZRME"
   },
   {
-   "key": "FXV67EVP",
-   "name": "Lean",
-   "parent": "A3ZHFX6K"
-  },
-  {
-   "key": "P854X6QH",
-   "name": "Machine Learning & Audio",
-   "parent": "ZXZ2C8AN"
-  },
-  {
    "key": "388RS579",
    "name": "Machine Learning & Audio Signal Processing",
    "parent": null
@@ -215,11 +185,6 @@
    "key": "4FKE4F8W",
    "name": "Multimodal Learning & Contrastive Losses",
    "parent": "388RS579"
-  },
-  {
-   "key": "FFI8CUMA",
-   "name": "Mycenaean World",
-   "parent": "U7HNT49E"
   },
   {
    "key": "TPC6Q2K8",
@@ -267,11 +232,6 @@
    "parent": "J4Q3Q3PY"
   },
   {
-   "key": "JFYZE585",
-   "name": "Resource Competition & Bilingualism",
-   "parent": "ZXZ2C8AN"
-  },
-  {
    "key": "YEIMZRME",
    "name": "Rome",
    "parent": "U7HNT49E"
@@ -280,11 +240,6 @@
    "key": "SUSBYMYL",
    "name": "Source Separation & Bioacoustics",
    "parent": "388RS579"
-  },
-  {
-   "key": "RPRGM4AI",
-   "name": "Speech Decoding & BCI",
-   "parent": null
   },
   {
    "key": "Z3RPBTJU",
@@ -300,11 +255,6 @@
    "key": "RHFI5T2H",
    "name": "Statistical Learning & Language Acquisition",
    "parent": "J4Q3Q3PY"
-  },
-  {
-   "key": "UXYJM46F",
-   "name": "Stress, Focus & Prosodic Structure",
-   "parent": "BZPLIYJA"
   },
   {
    "key": "D5UAEACJ",
